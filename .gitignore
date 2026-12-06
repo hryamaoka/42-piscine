@@ -1,0 +1,11 @@
+# build artifacts
+a.out
+*.o
+*.a
+*.gch
+*.dSYM/
+
+# OS / editor
+.DS_Store
+*.swp
+*~
